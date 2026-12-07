@@ -1,0 +1,67 @@
+heightmapcluster.create HeighmapCluster
+heightmapcluster.setClusterSize 3
+heightmapcluster.setHeightmapSize 4096
+
+rem --- primary ---
+heightmapcluster.addHeightmap Heightmap 0 0
+heightmap.setSize 1025 1025
+heightmap.setScale 4/0.00396729/4
+heightmap.setBitResolution 16
+heightmap.setModified 1
+heightmap.loadHeightData Levels/bamyan/HeightmapPrimary.raw
+heightmap.setMaterialScale 1
+heightmap.loadMaterialData Levels/bamyan/HeightmapPrimary.mat
+
+rem --- secondary ---
+heightmapcluster.addHeightmap Heightmap -1 -1
+heightmap.setSize 257 257
+heightmap.setScale 16/1.01563/16
+heightmap.setBitResolution 8
+heightmap.setModified 1
+heightmap.loadHeightData Levels/bamyan/HeightmapSecondary_L1U1.raw
+heightmapcluster.addHeightmap Heightmap 0 -1
+heightmap.setSize 257 257
+heightmap.setScale 16/1.01563/16
+heightmap.setBitResolution 8
+heightmap.setModified 1
+heightmap.loadHeightData Levels/bamyan/HeightmapSecondary_U1.raw
+heightmapcluster.addHeightmap Heightmap 1 -1
+heightmap.setSize 257 257
+heightmap.setScale 16/1.01563/16
+heightmap.setBitResolution 8
+heightmap.setModified 1
+heightmap.loadHeightData Levels/bamyan/HeightmapSecondary_R1U1.raw
+
+heightmapcluster.addHeightmap Heightmap -1 0
+heightmap.setSize 257 257
+heightmap.setScale 16/1.01563/16
+heightmap.setBitResolution 8
+heightmap.setModified 1
+heightmap.loadHeightData Levels/bamyan/HeightmapSecondary_L1.raw
+heightmapcluster.addHeightmap Heightmap 1 0
+heightmap.setSize 257 257
+heightmap.setScale 16/1.01563/16
+heightmap.setBitResolution 8
+heightmap.setModified 1
+heightmap.loadHeightData Levels/bamyan/HeightmapSecondary_R1.raw
+
+heightmapcluster.addHeightmap Heightmap -1 1
+heightmap.setSize 257 257
+heightmap.setScale 16/1.01563/16
+heightmap.setBitResolution 8
+heightmap.setModified 1
+heightmap.loadHeightData Levels/bamyan/HeightmapSecondary_L1D1.raw
+heightmapcluster.addHeightmap Heightmap 0 1
+heightmap.setSize 257 257
+heightmap.setScale 16/1.01563/16
+heightmap.setBitResolution 8
+heightmap.setModified 1
+heightmap.loadHeightData Levels/bamyan/HeightmapSecondary_D1.raw
+heightmapcluster.addHeightmap Heightmap 1 1
+heightmap.setSize 257 257
+heightmap.setScale 16/1.01563/16
+heightmap.setBitResolution 8
+heightmap.setModified 1
+heightmap.loadHeightData Levels/bamyan/HeightmapSecondary_R1D1.raw
+
+heightmapcluster.setSeaWaterLevel -20
