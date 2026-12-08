@@ -1,0 +1,67 @@
+heightmapcluster.create HeighmapCluster
+heightmapcluster.setClusterSize 3
+heightmapcluster.setHeightmapSize 8192
+
+rem --- primary ---
+heightmapcluster.addHeightmap Heightmap 0 0
+heightmap.setSize 129 129
+heightmap.setScale 64/0.00115966796875/64
+heightmap.setBitResolution 8
+heightmap.setModified 1
+heightmap.loadHeightData Levels/the_falklands/HeightmapPrimary.raw
+heightmap.setMaterialScale 1
+heightmap.loadMaterialData Levels/the_falklands/HeightmapPrimary.mat
+
+rem --- secondary ---
+heightmapcluster.addHeightmap Heightmap -1 -1
+heightmap.setSize 129 129
+heightmap.setScale 64/0.64/64
+heightmap.setBitResolution 8
+heightmap.setModified 0
+heightmap.loadHeightData Levels/the_falklands/HeightmapSecondary_L1U1.raw
+heightmapcluster.addHeightmap Heightmap 0 -1
+heightmap.setSize 129 129
+heightmap.setScale 64/0.64/64
+heightmap.setBitResolution 8
+heightmap.setModified 0
+heightmap.loadHeightData Levels/the_falklands/HeightmapSecondary_U1.raw
+heightmapcluster.addHeightmap Heightmap 1 -1
+heightmap.setSize 129 129
+heightmap.setScale 64/0.64/64
+heightmap.setBitResolution 8
+heightmap.setModified 0
+heightmap.loadHeightData Levels/the_falklands/HeightmapSecondary_R1U1.raw
+
+heightmapcluster.addHeightmap Heightmap -1 0
+heightmap.setSize 129 129
+heightmap.setScale 64/0.64/64
+heightmap.setBitResolution 8
+heightmap.setModified 0
+heightmap.loadHeightData Levels/the_falklands/HeightmapSecondary_L1.raw
+heightmapcluster.addHeightmap Heightmap 1 0
+heightmap.setSize 129 129
+heightmap.setScale 64/0.64/64
+heightmap.setBitResolution 8
+heightmap.setModified 0
+heightmap.loadHeightData Levels/the_falklands/HeightmapSecondary_R1.raw
+
+heightmapcluster.addHeightmap Heightmap -1 1
+heightmap.setSize 129 129
+heightmap.setScale 64/0.64/64
+heightmap.setBitResolution 8
+heightmap.setModified 0
+heightmap.loadHeightData Levels/the_falklands/HeightmapSecondary_L1D1.raw
+heightmapcluster.addHeightmap Heightmap 0 1
+heightmap.setSize 129 129
+heightmap.setScale 64/0.64/64
+heightmap.setBitResolution 8
+heightmap.setModified 0
+heightmap.loadHeightData Levels/the_falklands/HeightmapSecondary_D1.raw
+heightmapcluster.addHeightmap Heightmap 1 1
+heightmap.setSize 129 129
+heightmap.setScale 64/0.64/64
+heightmap.setBitResolution 8
+heightmap.setModified 0
+heightmap.loadHeightData Levels/the_falklands/HeightmapSecondary_R1D1.raw
+
+heightmapcluster.setSeaWaterLevel -9982
